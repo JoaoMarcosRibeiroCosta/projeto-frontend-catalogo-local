@@ -3,38 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo Local - Grupo 5</title>
+    <title>Sabor Local - Lanches Artesanais</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <h1>Nome da Loja</h1>
+        <div class="logo">
+            <h1>Sabor Local 🍔</h1>
+        </div>
         <nav>
             <ul>
                 <li><a href="index.html">Início</a></li>
-                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="#catalogo">Cardápio</a></li>
+                <li><a href="cadastro.html">Criar Conta</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+        <section id="banner">
+            <h2>Os melhores lanches da região!</h2>
+            <p>Ingredientes frescos e sabor inigualável.</p>
+        </section>
+
         <section id="catalogo">
-            <h2>Nosso Catálogo</h2>
-            <article>
-                <h3>Produto Exemplo</h3>
-                <p>Descrição breve do produto.</p>
-                <button>Adicionar ao Carrinho</button>
-            </article>
+            <h2>Nosso Cardápio</h2>
+            <div class="grid-produtos">
+                <article class="produto">
+                    <img src="assets/images/lanche1.jpg" alt="X-Burguer Clássico">
+                    <h3>X-Burguer Clássico</h3>
+                    <p>Pão, carne bovina 150g, queijo e maionese da casa.</p>
+                    <span class="preco">R$ 25,00</span>
+                    <button onclick="alert('Produto adicionado ao carrinho!')">
+                        <i class="fas fa-shopping-cart"></i> Adicionar
+                    </button>
+                </article>
+
+                <article class="produto">
+                    <img src="assets/images/lanche2.jpg" alt="X-Salada Especial">
+                    <h3>X-Salada Especial</h3>
+                    <p>Pão, carne, queijo, alface, tomate e picles.</p>
+                    <span class="preco">R$ 28,00</span>
+                    <button onclick="alert('Produto adicionado ao carrinho!')">
+                        <i class="fas fa-shopping-cart"></i> Adicionar
+                    </button>
+                </article>
+
+                <article class="produto">
+                    <img src="assets/images/lanche3.jpg" alt="Combo Proteico">
+                    <h3>Combo Monster</h3>
+                    <p>Duas carnes, ovo, bacon e muito queijo.</p>
+                    <span class="preco">R$ 35,00</span>
+                    <button onclick="alert('Produto adicionado ao carrinho!')">
+                        <i class="fas fa-shopping-cart"></i> Adicionar
+                    </button>
+                </article>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 - Grupo 5 - UTFPR</p>
-        <p>Desenvolvido por: 
-            <a href="#">Arthur Henrique Caron</a> | 
-            <a href="#">João Marcos Ribeiro da Costa</a>
-        </p>
+        <div class="devs">
+            <p>Desenvolvido por:</p>
+            <a href="https://linkedin.com/in/seu-perfil" target="_blank">João Marcos Ribeiro da Costa</a>
+            <a href="https://linkedin.com/in/perfil-arthur" target="_blank">Arthur Henrique Caron</a>
+        </div>
+        <p>&copy; 2026 - Grupo 5 - UTFPR - Cornélio Procópio</p>
     </footer>
 
 </body>
