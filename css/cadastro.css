@@ -1,0 +1,7 @@
+.formulario_linha{
+    display: inline-block;
+}
+
+.formulario_linha label{
+    display: block;
+}
