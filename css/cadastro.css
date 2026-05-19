@@ -101,6 +101,19 @@ footer .devs a:hover {
     border-bottom: 2px solid var(--cor-primaria);
 }
 
+form > label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+form > input:not([type="submit"]) {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
 input {
   border-radius: 15px;
   padding: 10px;
@@ -124,6 +137,7 @@ input[type="submit"]:hover{
     font-weight: bolder;
     color: var(--cor-secundaria);
     border-color: var(--cor-secundaria);
+    transition: all 0.3s ease;
 }
 
 input::-webkit-outer-spin-button,
@@ -152,4 +166,5 @@ main + p{
 
 .formulario_linha label{
     display: block;
+    font-weight: bold;
 }
