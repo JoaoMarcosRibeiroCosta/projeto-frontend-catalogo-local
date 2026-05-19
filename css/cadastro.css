@@ -1,3 +1,151 @@
+:root {
+    --cor-primaria: #D32F2F;    
+    --cor-secundaria: #FFC107;  
+    --cor-escura: #212121;      
+    --cor-fundo: #F9F9F9;       
+    --cor-branca: #FFFFFF;
+
+    --fonte-titulos: 'Bebas Neue', sans-serif;
+    --fonte-texto: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--cor-fundo);
+    color: var(--cor-escura);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-escura);
+    color: var(--cor-branca);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid var(--cor-secundaria);
+}
+
+header .logo h1 {
+    font-family: var(--fonte-titulos);
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--cor-secundaria);
+}
+
+footer {
+    background-color: var(--cor-escura);
+    color: #999999;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 20px;
+    border-top: 4px solid var(--cor-primaria);
+}
+
+footer .devs {
+    margin-bottom: 15px;
+}
+
+footer .devs p {
+    color: var(--cor-branca);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+footer .devs a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 0.95rem;
+    transition: underline 0.2s;
+}
+
+footer .devs a:hover {
+    text-decoration: underline;
+}
+
+#cadastro{
+    text-align: center;
+    margin-top: 15px;
+}
+
+#cadastro h2{
+    font-family: var(--fonte-titulos);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--cor-primaria);
+    border-bottom: 2px solid var(--cor-primaria);
+}
+
+input {
+  border-radius: 15px;
+  padding: 10px;
+  border: 2px solid #ccc;
+}
+
+input:focus{
+    border: 1px solid var(--cor-secundaria);
+    outline: none;
+    box-shadow: #FFA500;
+}
+
+input[type="submit"]{
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    font-weight: bold;
+    transform: scale(1.5);
+}
+
+input[type="submit"]:hover{
+    font-weight: bolder;
+    color: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+main + p{
+    color: var(--cor-primaria);
+    text-align: left;
+    margin-top: 10px;
+    font-style: italic;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
 .formulario_linha{
     display: inline-block;
 }
