@@ -15,8 +15,12 @@ Segue abaixo a descrição da estrutura:
 |-------->CSS/                                     Diretório com folhas de estilos
           | 
           |---------->style.css                    Folha de estilos da landing page
-          |---------->cadastro.css                 Folha da estilos da página de cadastro
-|-------->imagens/                                 Diretório com as imagens
+          |---------->cadastro.css                 Folha de estilos da página de cadastro
+|-------->assets/images                            Diretório com as imagens
+          |
+          |---------->lanche1.jpg
+          |---------->lanche2.jpg
+          |---------->lanche3.jpg
 |-------->html/                                    Diretório com as demais páginas HTML
           |
           |---------->cadastro.html 
