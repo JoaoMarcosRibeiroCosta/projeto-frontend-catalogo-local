@@ -15,6 +15,7 @@ Segue abaixo a descrição da estrutura:
 |-------->CSS/                                     Diretório com folhas de estilos
           | 
           |---------->style.css                    Folha de estilos da landing page
+          |---------->cadastro.css                 Folha da estilos da página de cadastro
 |-------->imagens/                                 Diretório com as imagens
 |-------->html/                                    Diretório com as demais páginas HTML
           |
