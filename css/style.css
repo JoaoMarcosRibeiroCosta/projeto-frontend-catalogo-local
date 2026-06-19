@@ -9,6 +9,14 @@
     --fonte-texto: 'Roboto', sans-serif;
 }
 
+.acessibilidade{
+    --cor-primaria: #8B0000;
+    --cor-secundaria: #FFC107; 
+    --cor-escura: #212121;
+    --cor-fundo: #F9F9F9;
+    --cor-branca: #FFFFFF;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -188,4 +196,32 @@ footer .devs a {
 
 footer .devs a:hover {
     text-decoration: underline;
+}
+
+/*Seção de acessibilidade*/
+
+body.acessibilidade{
+    background-color: var(--cor-branca);
+    color: #000000
+}
+
+body.acessibilidade p,
+body.acessibilidade li{
+    margin-bottom: 2em;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+    word-spacing: 0.16em;
+    max-width: 80ch;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+body.acessibilidade td, 
+body.acessibilidade span{
+    line-height: 1.5;
+}
+
+body.acessibilidade .produto p{
+    height: auto;
+    overflow: visible;
 }
