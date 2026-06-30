@@ -23,7 +23,10 @@ Segue abaixo a descrição da estrutura:
           |---------->lanche3.jpg
 |-------->html/                                    Diretório com as demais páginas HTML
           |
-          |---------->cadastro.html 
+          |---------->cadastro.html
+|-------->js/
+          |
+          |---------->acessibilidade.js            Script para o botão de acessibilidade
 ```
 
 # Nome dos integrantes
